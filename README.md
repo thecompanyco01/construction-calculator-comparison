@@ -8,27 +8,27 @@ Contractors, builders, and DIY homeowners need accurate calculators but it's har
 
 ## Quick Comparison
 
-| Calculator Type | BuiltRight Academy | OmniCalculator | Calculator.net | BuildCalculate |
-|---|---|---|---|---|
-| Concrete Calculator | ✅ w/ cost estimate | ✅ Basic | ✅ Basic | ✅ w/ cost |
-| Paint Calculator | ✅ w/ room types | ✅ Basic | ❌ | ✅ Basic |
-| Roofing Calculator | ✅ w/ pitch factor | ❌ | ❌ | ✅ Basic |
-| Drywall Calculator | ✅ w/ waste factor | ❌ | ❌ | ✅ Basic |
-| Gravel Calculator | ✅ | ✅ | ❌ | ❌ |
-| Mulch Calculator | ✅ | ✅ | ❌ | ❌ |
-| Asphalt Calculator | ✅ | ❌ | ❌ | ❌ |
-| Paver Calculator | ✅ | ❌ | ❌ | ❌ |
-| Deck Calculator | ✅ | ❌ | ❌ | ❌ |
-| BTU Calculator | ✅ | ✅ | ✅ | ❌ |
-| Wire Size Calculator | ✅ | ❌ | ❌ | ❌ |
-| Siding Calculator | ✅ | ❌ | ❌ | ❌ |
-| Square Footage | ✅ | ✅ | ✅ | ❌ |
-| **Total Calculators** | **40+** | **10** | **5** | **5** |
-| Cost Estimates | ✅ | ❌ | ❌ | ✅ |
-| Business Templates | ✅ | ❌ | ❌ | ❌ |
-| State Licensing Guides | ✅ (50 states) | ❌ | ❌ | ❌ |
-| Mobile Optimized | ✅ | ✅ | ⚠️ | ✅ |
-| No Signup Required | ✅ | ✅ | ✅ | ✅ |
+| Calculator Type | BuiltRight Academy | OmniCalculator | Calculator.net | BuildCalculate | Concrete Estimator Hub |
+|---|---|---|---|---|---|
+| Concrete Calculator | ✅ w/ cost estimate | ✅ Basic | ✅ Basic | ✅ w/ cost | ✅ w/ cost + quote checks |
+| Paint Calculator | ✅ w/ room types | ✅ Basic | ❌ | ✅ Basic | ❌ |
+| Roofing Calculator | ✅ w/ pitch factor | ❌ | ❌ | ✅ Basic | ❌ |
+| Drywall Calculator | ✅ w/ waste factor | ❌ | ❌ | ✅ Basic | ❌ |
+| Gravel Calculator | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Mulch Calculator | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Asphalt Calculator | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Paver Calculator | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Deck Calculator | ✅ | ❌ | ❌ | ❌ | ❌ |
+| BTU Calculator | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Wire Size Calculator | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Siding Calculator | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Square Footage | ✅ | ✅ | ✅ | ❌ | ⚠️ concrete slab area only |
+| **Total Calculators** | **40+** | **10** | **5** | **5** | **20+ concrete tools** |
+| Cost Estimates | ✅ | ❌ | ❌ | ✅ | ✅ |
+| Business Templates | ✅ | ❌ | ❌ | ❌ | ⚠️ quote/proposal worksheets |
+| State Licensing Guides | ✅ (50 states) | ❌ | ❌ | ❌ | ❌ |
+| Mobile Optimized | ✅ | ✅ | ⚠️ | ✅ | ✅ |
+| No Signup Required | ✅ | ✅ | ✅ | ✅ | ✅ for core tools |
 
 ## Full Calculator List — BuiltRight Academy
 
@@ -79,6 +79,16 @@ Contractors, builders, and DIY homeowners need accurate calculators but it's har
 - [Lumber Calculator](https://builtright-academy.vercel.app/tools/lumber-calculator) — board feet and cost
 - [Soil Calculator](https://builtright-academy.vercel.app/tools/soil-calculator)
 - [Pool Volume Calculator](https://builtright-academy.vercel.app/tools/pool-volume-calculator)
+
+## Full Calculator List — Concrete Estimator Hub
+
+[Concrete Estimator Hub](https://concreteestimatorhub.com/) focuses on concrete quantity, buying-path, and quote-prep workflows rather than every construction trade. Core free tools include:
+
+- [Concrete Slab Calculator](https://concreteestimatorhub.com/concrete-slab-calculator) — cubic yards, bags, waste margin, cost, and slab quote checks
+- [Concrete Bag Calculator](https://concreteestimatorhub.com/concrete-bag-calculator) — 40/60/80 lb bags, pallets, pickup weight, and ready-mix threshold
+- [Ready-Mix vs Bags Calculator](https://concreteestimatorhub.com/ready-mix-vs-bags-calculator) — compare bagged concrete against ready-mix delivery, minimums, and fees
+- [Concrete Cost Calculator](https://concreteestimatorhub.com/concrete-cost-calculator) — material cost, local assumptions, and quote review handoff
+- [Concrete Quote Reviewer](https://concreteestimatorhub.com/concrete-quote-reviewer) — check whether supplier or contractor quotes include the right scope items
 
 ## Business Resources
 
